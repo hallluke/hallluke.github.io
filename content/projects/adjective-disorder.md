@@ -2,7 +2,7 @@
 title: "Adjective Disorder"
 date: 2026-11-29
 status: "Completed"
-draft: false
+draft: true
 tags:
   - JavaScript
   - Tracery
