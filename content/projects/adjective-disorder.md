@@ -2,18 +2,17 @@
 title: "Adjective Disorder"
 date: 2026-11-29
 status: "Completed"
-draft: true
+draft: false
 tags:
-- JavaScript
-- Tracery
-- Generative
-- Creative Coding
-- Linguistics
-  featured: false
-  draft: false
-  description: "A generative eight-page mini-zine exploring adjective order in English."
-  project_url_slug: "adjective-disorder"
-  project_link_label: "Read the zine"
+  - JavaScript
+  - Tracery
+  - Generative
+  - Creative Coding
+  - Linguistics
+featured: false
+description: "A generative eight-page mini-zine exploring adjective order in English."
+project_url_slug: "adjective-disorder"
+project_link_label: "Read the zine"
 ---
 
 Adjective Disorder is a generative miniature zine created for the 2026 Lingthusiasm [Linguistics Zine Challenge](https://lingthusiasm.com/post/829947863269294080/announcing-the-linguistics-zine-challenge). It explores the largely unspoken rules governing adjective order in English: why a small blue car sounds perfectly ordinary, but a blue small car sounds somehow wrong. The eight-page booklet presents a series of linguistic specimens, inviting readers to recognise patterns they probably already use without consciously knowing the rules.
