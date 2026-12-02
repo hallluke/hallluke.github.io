@@ -3,7 +3,6 @@ title: "Adjective Disorder"
 date: 2026-11-30
 status: "Completed"
 draft: false
-featuredOrder: 4
 tags:
   - JavaScript
   - Tracery
@@ -15,7 +14,7 @@ description: "A procedurally generated publication exploring adjective order in 
 project_url_slug: "adjective-disorder"
 project_link_label: "Read the zine"
 gallery:
-  - src: "cover-page.png"
+  - src: "front-cover.png"
     alt: "The Adjective Disorder zine cover alongside a selection of interior pages."
     caption: "An experimental linguistic publication"
     featured: true
