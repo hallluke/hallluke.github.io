@@ -19,37 +19,37 @@ gallery:
     caption: "An experimental linguistic publication"
     featured: true
     thumbnail:
-      zoom: 1
-      x: 50
-      y: 50
+      zoom: 2.21
+      x: 49
+      y: 57
   - src: "spread-one.png"
     alt: "A two-page spread containing generated adjective-order exercises."
     caption: "Run through a dusty old photocopier a few times"
     thumbnail:
-      zoom: 1
-      x: 50
-      y: 50
+      zoom: 2.24
+      x: 92
+      y: 22
   - src: "spread-two.png"
     alt: "A reference table and diagrams illustrating conventional English adjective order."
     caption: "Making the unwritten rules visible"
     thumbnail:
-      zoom: 1
-      x: 50
-      y: 50
+      zoom: 2.06
+      x: 99
+      y: 55
   - src: "spread-three.png"
     alt: "Pages showing increasing amounts of word-shuffling and how compound words compare to descriptors."
     caption: "Comparing and contrasting multiple adjectives"
     thumbnail:
-      zoom: 1
-      x: 50
-      y: 50
+      zoom: 2.72
+      x: 90
+      y: 92
   - src: "back-cover.png"
     alt: "The final page showing one common arrangement and the zine credits."
     caption: "A final reminder from v1.0, edition 4292906456"
     thumbnail:
-      zoom: 1
-      x: 50
-      y: 50
+      zoom: 2.25
+      x: 49
+      y: 34
 ---
 
 Adjective Disorder is a generative miniature zine created for the 2026 Lingthusiasm [Linguistics Zine Challenge](https://lingthusiasm.com/post/829947863269294080/announcing-the-linguistics-zine-challenge). It explores the largely unspoken rules governing adjective order in English: why a small blue car sounds perfectly ordinary, but a blue small car sounds somehow wrong. The eight-page booklet presents a series of linguistic specimens, inviting readers to recognise patterns they probably already use without consciously knowing the rules.
